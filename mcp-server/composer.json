@@ -1,0 +1,16 @@
+{
+  "name": "learning/magento-mcp-server",
+  "description": "MCP server adapter for Magento Open Source",
+  "type": "project",
+  "require": {
+    "php": "^8.5",
+    "mcp/sdk": "^0.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "Learning\\MagentoMcp\\": "src/"
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}

@@ -1,0 +1,15 @@
+{
+  "name": "learning/magento-ai-agent",
+  "description": "PHP AI Agent Host and MCP client",
+  "type": "project",
+  "require": {
+    "php": "^8.5",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Learning\\AiAgent\\": "src/"
+    }
+  }
+}
